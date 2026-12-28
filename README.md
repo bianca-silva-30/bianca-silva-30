@@ -18,8 +18,6 @@ Faço o técnico em Desenvolvimento de Software. Meu foco é **Python**, com **D
 
 <img src="https://raw.githubusercontent.com/bianca-silva-30/bianca-silva-30/output/progresso.svg" width="100%" alt="Barra de progresso do curso" />
 
-### 🐍 Comendo meus commits
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bianca-silva-30/bianca-silva-30/output/snake-dark.svg" />
   <img width="100%" alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/bianca-silva-30/bianca-silva-30/output/snake.svg" />
