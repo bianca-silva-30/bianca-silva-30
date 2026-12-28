@@ -1,4 +1,4 @@
-<img src="./header.svg" width="100%" alt="seunome, dev iniciante" />
+<img src="./header.svg" width="100%" alt="bianca, dev iniciante" />
 
 <p align="center">
   <a href="https://github.com/SEU_USUARIO"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -13,7 +13,7 @@
 
 ### 🛠️ Ferramentas
 
-- **VS Code**: meu editor
+- **PyCharm**: meu editor
 - **Figma**: design de interfaces
 - **Arc**: navegador
 
